@@ -1,0 +1,29 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.966618",
+   "Default View_TopLeft":"-97,82",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.7.1 2023-07-26 3bc4126617 VDI=43 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port port-id_resetn -pg 1 -lvl 0 -x 0 -y 80 -defaultsOSRD
+preplace port port-id_sys_clk -pg 1 -lvl 0 -x 0 -y 100 -defaultsOSRD
+preplace port port-id_tx -pg 1 -lvl 4 -x 1250 -y 240 -defaultsOSRD
+preplace inst axi_uartlite_0 -pg 1 -lvl 3 -x 1100 -y 410 -defaultsOSRD
+preplace inst axi_lite_master_0 -pg 1 -lvl 2 -x 790 -y 120 -defaultsOSRD
+preplace inst axi_protocol_checker_0 -pg 1 -lvl 2 -x 790 -y 350 -defaultsOSRD
+preplace inst axi_lite_0 -pg 1 -lvl 1 -x 440 -y 100 -defaultsOSRD
+preplace netloc axi_lite_0_read 1 1 1 630 60n
+preplace netloc axi_lite_0_read_addr 1 1 1 590 80n
+preplace netloc axi_lite_0_write 1 1 1 N 100
+preplace netloc axi_lite_0_write_addr 1 1 1 N 120
+preplace netloc axi_lite_0_write_data 1 1 1 N 140
+preplace netloc axi_lite_master_0_read_data 1 0 3 290 -10 NJ -10 940
+preplace netloc axi_uartlite_0_tx 1 3 1 1210 240n
+preplace netloc clk_0_1 1 0 3 280 200 640 260 950J
+preplace netloc resetn_0_1 1 0 3 280 0 620 270 940J
+preplace netloc axi_lite_master_0_m_axi 1 2 1 960 90n
+levelinfo -pg 1 0 440 790 1100 1250
+pagesize -pg 1 -db -bbox -sgen -100 -250 1390 660
+"
+}
+0

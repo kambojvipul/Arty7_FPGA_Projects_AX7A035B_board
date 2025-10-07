@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/kambo/OneDrive/Desktop/fpga_projects/arty_7_board/SPI_Master_verilog/SPI_Master_verilog.srcs/sources_1/new/spi_master_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module spi_master_tx
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/kambo/OneDrive/Desktop/fpga_projects/arty_7_board/SPI_Master_verilog/SPI_Master_verilog.srcs/sim_1/new/tb_spi_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_spi_tx

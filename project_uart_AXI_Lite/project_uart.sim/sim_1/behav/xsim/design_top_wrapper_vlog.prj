@@ -1,0 +1,19 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../project_uart.gen/sources_1/bd/design_top/ipshared/f0b6/hdl/verilog" --include "C:/Xilinx/Vivado/2024.1/data/xilinx_vip/include" \
+"../../../../project_uart.srcs/sources_1/new/axi_master_lite.v" \
+"../../../../project_uart.srcs/sources_1/new/axi_top.v" \
+"../../../../project_uart.ip_user_files/bd/design_top/ip/design_top_axi_lite_master_0_0/sim/design_top_axi_lite_master_0_0.v" \
+
+sv xil_defaultlib  --include "../../../../project_uart.gen/sources_1/bd/design_top/ipshared/f0b6/hdl/verilog" --include "C:/Xilinx/Vivado/2024.1/data/xilinx_vip/include" \
+"../../../../project_uart.ip_user_files/bd/design_top/ip/design_top_axi_protocol_checker_0_0/sim/design_top_axi_protocol_checker_0_0.sv" \
+
+verilog xil_defaultlib  --include "../../../../project_uart.gen/sources_1/bd/design_top/ipshared/f0b6/hdl/verilog" --include "C:/Xilinx/Vivado/2024.1/data/xilinx_vip/include" \
+"../../../../project_uart.ip_user_files/bd/design_top/ip/design_top_axi_lite_0_1/sim/design_top_axi_lite_0_1.v" \
+"../../../../project_uart.ip_user_files/bd/design_top/sim/design_top.v" \
+"../../../../project_uart.gen/sources_1/bd/design_top/hdl/design_top_wrapper.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

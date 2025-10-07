@@ -1,0 +1,6 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/basics/project_uart/project_uart.ip_user_files/bd/design_top/ip/design_top_axi_lite_0_1/sim/design_top_axi_lite_0_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_top_axi_lite_0_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/basics/project_uart/project_uart.ip_user_files/bd/design_top/sim/design_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/hdl/design_top_wrapper.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module design_top_wrapper

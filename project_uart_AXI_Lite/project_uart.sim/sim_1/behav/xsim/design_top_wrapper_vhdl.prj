@@ -1,0 +1,6 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../project_uart.ip_user_files/bd/design_top/ip/design_top_axi_uartlite_0_0/sim/design_top_axi_uartlite_0_0.vhd" \
+
+# Do not sort compile order
+nosort

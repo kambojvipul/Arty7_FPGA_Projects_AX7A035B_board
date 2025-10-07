@@ -1,0 +1,306 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Thu Oct 31 16:39:23 2024
+# Process ID: 15432
+# Current directory: C:/basics/project_uart/project_uart.runs/design_top_axi_lite_0_1_synth_1
+# Command line: vivado.exe -log design_top_axi_lite_0_1.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_top_axi_lite_0_1.tcl
+# Log file: C:/basics/project_uart/project_uart.runs/design_top_axi_lite_0_1_synth_1/design_top_axi_lite_0_1.vds
+# Journal file: C:/basics/project_uart/project_uart.runs/design_top_axi_lite_0_1_synth_1\vivado.jou
+# Running On        :kiclabserver
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :22631
+# Processor Detail  :Intel(R) Core(TM) i9-14900KF
+# CPU Frequency     :3187 MHz
+# CPU Physical cores:24
+# CPU Logical cores :32
+# Host memory       :68423 MB
+# Swap memory       :4294 MB
+# Total Virtual     :72718 MB
+# Available Virtual :49146 MB
+#-----------------------------------------------------------
+source design_top_axi_lite_0_1.tcl -notrace
+create_project: Time (s): cpu = 00:00:02 ; elapsed = 00:00:05 . Memory (MB): peak = 547.906 ; gain = 201.012
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+Command: synth_design -top design_top_axi_lite_0_1 -part xc7a35ticsg324-1L -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Device 21-403] Loading part xc7a35ticsg324-1L
+INFO: [Device 21-9227] Part: xc7a35ticsg324-1L does not have CEAM library.
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 31980
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:05 . Memory (MB): peak = 1411.156 ; gain = 447.875
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_top_axi_lite_0_1' [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ip/design_top_axi_lite_0_1/synth/design_top_axi_lite_0_1.v:53]
+INFO: [Synth 8-6157] synthesizing module 'axi_lite' [C:/basics/project_uart/project_uart.srcs/sources_1/new/axi_top.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'axi_lite' (0#1) [C:/basics/project_uart/project_uart.srcs/sources_1/new/axi_top.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'design_top_axi_lite_0_1' (0#1) [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ip/design_top_axi_lite_0_1/synth/design_top_axi_lite_0_1.v:53]
+WARNING: [Synth 8-7129] Port read_data[31] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[30] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[29] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[28] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[27] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[26] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[25] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[24] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[23] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[22] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[21] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[20] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[19] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[18] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[17] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[16] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[15] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[14] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[13] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[12] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[11] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[10] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[9] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[8] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[7] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[6] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[5] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[4] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[3] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[2] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[1] in module axi_lite is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[0] in module axi_lite is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 1525.484 ; gain = 562.203
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 1525.484 ; gain = 562.203
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 1525.484 ; gain = 562.203
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1525.484 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1617.777 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 1618.066 ; gain = 0.289
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:03 ; elapsed = 00:00:10 . Memory (MB): peak = 1618.066 ; gain = 654.785
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35ticsg324-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:03 ; elapsed = 00:00:10 . Memory (MB): peak = 1618.066 ; gain = 654.785
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:03 ; elapsed = 00:00:10 . Memory (MB): peak = 1618.066 ; gain = 654.785
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:10 . Memory (MB): peak = 1618.066 ; gain = 654.785
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 1     
++---Registers : 
+	               32 Bit    Registers := 2     
+	               24 Bit    Registers := 2     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   4 Input    1 Bit        Muxes := 6     
+	   2 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port read_data[31] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[30] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[29] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[28] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[27] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[26] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[25] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[24] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[23] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[22] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[21] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[20] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[19] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[18] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[17] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[16] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[15] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[14] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[13] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[12] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[11] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[10] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[9] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[8] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[7] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[6] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[5] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[4] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[3] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[2] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[1] in module design_top_axi_lite_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port read_data[0] in module design_top_axi_lite_0_1 is either unconnected or has no load
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'inst/r_flag_reg__0/Q' [C:/basics/project_uart/project_uart.srcs/sources_1/new/axi_top.v:24]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'VCC' [C:/basics/project_uart/project_uart.srcs/sources_1/new/axi_top.v:24]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [C:/basics/project_uart/project_uart.srcs/sources_1/new/axi_top.v:24]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 1st driver pin 'inst/w_flag_reg__0/Q' [C:/basics/project_uart/project_uart.srcs/sources_1/new/axi_top.v:25]
+CRITICAL WARNING: [Synth 8-6859] multi-driven net on pin Q with 2nd driver pin 'VCC' [C:/basics/project_uart/project_uart.srcs/sources_1/new/axi_top.v:25]
+CRITICAL WARNING: [Synth 8-6858] multi-driven net Q is connected to at least one constant driver which has been preserved, other driver is ignored [C:/basics/project_uart/project_uart.srcs/sources_1/new/axi_top.v:25]
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:04 ; elapsed = 00:00:11 . Memory (MB): peak = 1618.066 ; gain = 654.785
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:04 ; elapsed = 00:00:14 . Memory (MB): peak = 1618.066 ; gain = 654.785
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:04 ; elapsed = 00:00:14 . Memory (MB): peak = 1618.066 ; gain = 654.785
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:04 ; elapsed = 00:00:14 . Memory (MB): peak = 1618.066 ; gain = 654.785
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:05 ; elapsed = 00:00:17 . Memory (MB): peak = 1618.066 ; gain = 654.785
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:05 ; elapsed = 00:00:17 . Memory (MB): peak = 1618.066 ; gain = 654.785
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:05 ; elapsed = 00:00:17 . Memory (MB): peak = 1618.066 ; gain = 654.785
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:05 ; elapsed = 00:00:17 . Memory (MB): peak = 1618.066 ; gain = 654.785
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:17 . Memory (MB): peak = 1618.066 ; gain = 654.785
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:05 ; elapsed = 00:00:17 . Memory (MB): peak = 1618.066 ; gain = 654.785
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |CARRY4 |     8|
+|2     |LUT1   |     1|
+|3     |LUT3   |     2|
+|4     |LUT4   |     8|
+|5     |LUT5   |     4|
+|6     |LUT6   |     2|
+|7     |FDRE   |    36|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:05 ; elapsed = 00:00:17 . Memory (MB): peak = 1618.066 ; gain = 654.785
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 6 critical warnings and 33 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:02 ; elapsed = 00:00:16 . Memory (MB): peak = 1618.066 ; gain = 562.203
+Synthesis Optimization Complete : Time (s): cpu = 00:00:05 ; elapsed = 00:00:17 . Memory (MB): peak = 1618.066 ; gain = 654.785
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1618.066 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 8 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1618.066 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: f0b9cb9e
+INFO: [Common 17-83] Releasing license: Synthesis
+23 Infos, 65 Warnings, 6 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:06 ; elapsed = 00:00:21 . Memory (MB): peak = 1618.066 ; gain = 1056.441
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1618.066 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/basics/project_uart/project_uart.runs/design_top_axi_lite_0_1_synth_1/design_top_axi_lite_0_1.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_top_axi_lite_0_1_utilization_synth.rpt -pb design_top_axi_lite_0_1_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Oct 31 16:39:51 2024...

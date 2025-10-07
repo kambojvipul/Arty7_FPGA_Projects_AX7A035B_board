@@ -1,0 +1,76 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Thu Oct 24 22:57:45 2024
+# Process ID: 25208
+# Current directory: C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent21184 C:\Users\kambo\Desktop\fpga_projects\fpga_projects\arty_7_board\project_eth_basic\project_eth_basic.xpr
+# Log file: C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic/vivado.log
+# Journal file: C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic\vivado.jou
+# Running On        :vipulkamboj
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :22631
+# Processor Detail  :Intel(R) Core(TM) i5-8350U CPU @ 1.70GHz
+# CPU Frequency     :1896 MHz
+# CPU Physical cores:4
+# CPU Logical cores :8
+# Host memory       :17006 MB
+# Swap memory       :2770 MB
+# Total Virtual     :19776 MB
+# Available Virtual :12285 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic/project_eth_basic.xpr
+update_compile_order -fileset sources_1
+open_hw_manager
+connect_hw_server -allow_non_jtag
+open_hw_target
+set_property PROGRAM.FILE {C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic/project_eth_basic.runs/impl_1/top_tx.bit} [get_hw_devices xc7a35t_0]
+set_property PROBES.FILE {C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic/project_eth_basic.runs/impl_1/top_tx.ltx} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic/project_eth_basic.runs/impl_1/top_tx.ltx} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+display_hw_ila_data [ get_hw_ila_data hw_ila_data_1 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7a35t_0] -filter {CELL_NAME=~"ila_inst"}]]
+set_property PROBES.FILE {C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic/project_eth_basic.runs/impl_1/top_tx.ltx} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic/project_eth_basic.runs/impl_1/top_tx.ltx} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic/project_eth_basic.runs/impl_1/top_tx.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+add_wave -into {hw_ila_data_1.wcfg} -radix hex { {state} }
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a35t_0] -filter {CELL_NAME=~"ila_inst"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a35t_0] -filter {CELL_NAME=~"ila_inst"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a35t_0] -filter {CELL_NAME=~"ila_inst"}]]
+close_hw_manager
+open_hw_manager
+connect_hw_server -allow_non_jtag
+open_hw_target
+set_property PROGRAM.FILE {C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic/project_eth_basic.runs/impl_1/top_tx.bit} [get_hw_devices xc7a35t_0]
+set_property PROBES.FILE {C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic/project_eth_basic.runs/impl_1/top_tx.ltx} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic/project_eth_basic.runs/impl_1/top_tx.ltx} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic/project_eth_basic.runs/impl_1/top_tx.ltx} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic/project_eth_basic.runs/impl_1/top_tx.ltx} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic/project_eth_basic.runs/impl_1/top_tx.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+display_hw_ila_data [ get_hw_ila_data hw_ila_data_1 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7a35t_0] -filter {CELL_NAME=~"ila_inst"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a35t_0] -filter {CELL_NAME=~"ila_inst"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a35t_0] -filter {CELL_NAME=~"ila_inst"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a35t_0] -filter {CELL_NAME=~"ila_inst"}]]
+set_property PROBES.FILE {C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic/project_eth_basic.runs/impl_1/top_tx.ltx} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic/project_eth_basic.runs/impl_1/top_tx.ltx} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic/project_eth_basic.runs/impl_1/top_tx.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a35t_0] -filter {CELL_NAME=~"ila_inst"}]
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a35t_0] -filter {CELL_NAME=~"ila_inst"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a35t_0] -filter {CELL_NAME=~"ila_inst"}]]
+set_property PROBES.FILE {C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic/project_eth_basic.runs/impl_1/top_tx.ltx} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic/project_eth_basic.runs/impl_1/top_tx.ltx} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic/project_eth_basic.runs/impl_1/top_tx.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+save_wave_config {C:/Users/kambo/Desktop/fpga_projects/fpga_projects/arty_7_board/project_eth_basic/project_eth_basic.hw/hw_1/wave/hw_ila_data_1/hw_ila_data_1.wcfg}

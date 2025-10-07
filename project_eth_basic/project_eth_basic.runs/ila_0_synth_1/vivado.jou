@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Thu Oct 24 21:58:40 2024
+# Process ID: 21396
+# Current directory: C:/project_eth_basic/project_eth_basic.runs/ila_0_synth_1
+# Command line: vivado.exe -log ila_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ila_0.tcl
+# Log file: C:/project_eth_basic/project_eth_basic.runs/ila_0_synth_1/ila_0.vds
+# Journal file: C:/project_eth_basic/project_eth_basic.runs/ila_0_synth_1\vivado.jou
+# Running On        :kiclabserver
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :22631
+# Processor Detail  :Intel(R) Core(TM) i9-14900KF
+# CPU Frequency     :3187 MHz
+# CPU Physical cores:24
+# CPU Logical cores :32
+# Host memory       :68423 MB
+# Swap memory       :4294 MB
+# Total Virtual     :72718 MB
+# Available Virtual :58978 MB
+#-----------------------------------------------------------
+source ila_0.tcl -notrace

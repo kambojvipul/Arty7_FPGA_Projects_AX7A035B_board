@@ -1,0 +1,10 @@
+0.7
+2020.2
+May 22 2024
+19:03:11
+C:/project_eth_basic/project_eth_basic.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.v,1729777781,verilog,,C:/project_eth_basic/project_eth_basic.srcs/sources_1/new/control_tx.v,,clk_wiz_0,,,../../../../project_eth_basic.ip_user_files/ipstatic,,,,,
+C:/project_eth_basic/project_eth_basic.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_clk_wiz.v,1729777780,verilog,,C:/project_eth_basic/project_eth_basic.gen/sources_1/ip/clk_wiz_0/clk_wiz_0.v,,clk_wiz_0_clk_wiz,,,../../../../project_eth_basic.ip_user_files/ipstatic,,,,,
+C:/project_eth_basic/project_eth_basic.gen/sources_1/ip/ila_0/sim/ila_0.v,1729821483,verilog,,C:/project_eth_basic/project_eth_basic.gen/sources_1/ip/clk_wiz_0/clk_wiz_0_clk_wiz.v,,ila_0,,,../../../../project_eth_basic.ip_user_files/ipstatic,,,,,
+C:/project_eth_basic/project_eth_basic.sim/sim_1/behav/xsim/glbl.v,1708598507,verilog,,,,glbl,,,,,,,,
+C:/project_eth_basic/project_eth_basic.srcs/sources_1/new/control_tx.v,1729822236,verilog,,C:/project_eth_basic/project_eth_basic.srcs/sources_1/new/top_tx.v,,UDP_IPV4_header;bigendian_switch;control_tx;crc_gen_tx;ethernet_top;fifo,,,../../../../project_eth_basic.ip_user_files/ipstatic,,,,,
+C:/project_eth_basic/project_eth_basic.srcs/sources_1/new/top_tx.v,1729821704,verilog,,,,top_tx,,,../../../../project_eth_basic.ip_user_files/ipstatic,,,,,

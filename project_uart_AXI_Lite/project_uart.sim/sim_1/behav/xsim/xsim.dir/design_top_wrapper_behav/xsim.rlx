@@ -1,0 +1,12 @@
+
+{ 
+    crc :  5041392393599931199  , 
+    ccp_crc :  0  , 
+    cmdline : " --incr --debug typical --relax --mt 2 -L xil_defaultlib -L axi_lite_ipif_v3_0_4 -L lib_pkg_v1_0_4 -L lib_srl_fifo_v1_0_4 -L lib_cdc_v1_0_3 -L axi_uartlite_v2_0_35 -L smartconnect_v1_0 -L axi_protocol_checker_v2_0_17 -L uvm -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot design_top_wrapper_behav xil_defaultlib.design_top_wrapper xil_defaultlib.glbl" , 
+    buildDate : "May 22 2024" , 
+    buildTime : "19:03:11" , 
+    linkCmd : "C:\\Xilinx\\Vivado\\2024.1\\data\\..\\tps\\mingw\\6.2.0\\win64.o\\nt\\bin\\gcc.exe -Wa,-W  -O -Wl,--stack,104857600 -o \"xsim.dir/design_top_wrapper_behav/xsimk.exe\"   \"xsim.dir/design_top_wrapper_behav/obj/xsim_0.win64.obj\" \"xsim.dir/design_top_wrapper_behav/obj/xsim_1.win64.obj\" \"xsim.dir/design_top_wrapper_behav/obj/xsim_2.win64.obj\" \"xsim.dir/design_top_wrapper_behav/obj/xsim_3.win64.obj\" \"xsim.dir/design_top_wrapper_behav/obj/xsim_4.win64.obj\" -L\"C:\\Xilinx\\Vivado\\2024.1\\lib\\win64.o\" -lrdi_simulator_kernel   -lrdi_simbridge_kernel" , 
+    aggregate_nets : 
+    [ 
+    ] 
+} 

@@ -1,0 +1,547 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Thu Oct 31 09:48:47 2024
+# Process ID: 24700
+# Current directory: C:/basics/project_uart/project_uart.runs/design_top_axi_protocol_checker_0_0_synth_1
+# Command line: vivado.exe -log design_top_axi_protocol_checker_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_top_axi_protocol_checker_0_0.tcl
+# Log file: C:/basics/project_uart/project_uart.runs/design_top_axi_protocol_checker_0_0_synth_1/design_top_axi_protocol_checker_0_0.vds
+# Journal file: C:/basics/project_uart/project_uart.runs/design_top_axi_protocol_checker_0_0_synth_1\vivado.jou
+# Running On        :kiclabserver
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :22631
+# Processor Detail  :Intel(R) Core(TM) i9-14900KF
+# CPU Frequency     :3187 MHz
+# CPU Physical cores:24
+# CPU Logical cores :32
+# Host memory       :68423 MB
+# Swap memory       :4294 MB
+# Total Virtual     :72718 MB
+# Available Virtual :48245 MB
+#-----------------------------------------------------------
+source design_top_axi_protocol_checker_0_0.tcl -notrace
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_top_axi_protocol_checker_0_0
+Command: synth_design -top design_top_axi_protocol_checker_0_0 -part xc7a35ticsg324-1L -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Device 21-403] Loading part xc7a35ticsg324-1L
+INFO: [Device 21-9227] Part: xc7a35ticsg324-1L does not have CEAM library.
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 32032
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:05 . Memory (MB): peak = 1411.539 ; gain = 449.652
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_top_axi_protocol_checker_0_0' [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ip/design_top_axi_protocol_checker_0_0/synth/design_top_axi_protocol_checker_0_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_checker_v2_0_17_top' [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6113]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_checker_v2_0_17_threadcam' [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:5709]
+INFO: [Synth 8-155] case statement is not full and has no default [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:5854]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_checker_v2_0_17_threadcam' (0#1) [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:5709]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_checker_v2_0_17_core' [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:2721]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_checker_v2_0_17_syn_fifo' [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:4115]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_checker_v2_0_17_syn_fifo' (0#1) [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:4115]
+INFO: [Synth 8-226] default block is never used [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:3361]
+INFO: [Synth 8-226] default block is never used [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:3383]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_checker_v2_0_17_axi4litepc_asr_inline' [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:58]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_checker_v2_0_17_axi4litepc_asr_inline' (0#1) [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:58]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_checker_v2_0_17_axi4pc_asr_inline' [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:148]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_checker_v2_0_17_axi4pc_asr_inline' (0#1) [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:148]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_checker_v2_0_17_syn_fifo__parameterized0' [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:4115]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_checker_v2_0_17_syn_fifo__parameterized0' (0#1) [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:4115]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_checker_v2_0_17_syn_fifo__parameterized1' [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:4115]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_checker_v2_0_17_syn_fifo__parameterized1' (0#1) [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:4115]
+WARNING: [Synth 8-324] index 2 out of range [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:3969]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_checker_v2_0_17_core' (0#1) [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:2721]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6654]
+INFO: [Synth 8-6157] synthesizing module 'axi_protocol_checker_v2_0_17_reporter' [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:4448]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_checker_v2_0_17_reporter' (0#1) [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:4448]
+INFO: [Synth 8-6155] done synthesizing module 'axi_protocol_checker_v2_0_17_top' (0#1) [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6113]
+INFO: [Synth 8-6155] done synthesizing module 'design_top_axi_protocol_checker_0_0' (0#1) [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ip/design_top_axi_protocol_checker_0_0/synth/design_top_axi_protocol_checker_0_0.sv:53]
+WARNING: [Synth 8-6014] Unused sequential element gen_deflt_chks.gen_ltwt_slave_side.s118_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:2386]
+WARNING: [Synth 8-6014] Unused sequential element gen_deflt_chks.gen_ltwt_slave_side.s120_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:2395]
+WARNING: [Synth 8-6014] Unused sequential element gen_deflt_chks.gen_ltwt_slave_side.s122_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:2404]
+WARNING: [Synth 8-6014] Unused sequential element gen_deflt_chks.gen_ltwt_slave_side.s124_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:2413]
+WARNING: [Synth 8-6014] Unused sequential element gen_deflt_chks.gen_ltwt_slave_side.s126_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:2422]
+WARNING: [Synth 8-6014] Unused sequential element gen_deflt_chks.gen_ltwt_slave_side.s128_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:2431]
+WARNING: [Synth 8-6014] Unused sequential element gen_deflt_chks.gen_ltwt_slave_side.s130_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:2440]
+WARNING: [Synth 8-6014] Unused sequential element gen_deflt_chks.gen_ltwt_slave_side.s132_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:2449]
+WARNING: [Synth 8-6014] Unused sequential element gen_deflt_chks.gen_ltwt_slave_side.s134_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:2458]
+WARNING: [Synth 8-6014] Unused sequential element gen_ltwt_slave_side.ASR_29_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:693]
+WARNING: [Synth 8-6014] Unused sequential element gen_ltwt_slave_side.ASR_58_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:746]
+WARNING: [Synth 8-6014] Unused sequential element gen_ltwt_slave_side.ASRX_1_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:848]
+WARNING: [Synth 8-6014] Unused sequential element gen_ltwt_slave_side.ASRX_4_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:881]
+WARNING: [Synth 8-6014] Unused sequential element gen_deflt_chks.gen_ltwt_slave_side.ASR_61_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:1737]
+WARNING: [Synth 8-6014] Unused sequential element gen_deflt_chks.gen_ltwt_slave_side.ASR_79_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:2388]
+WARNING: [Synth 8-6014] Unused sequential element gen_deflt_chks.gen_ltwt_slave_side.ASR_80_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:2397]
+WARNING: [Synth 8-6014] Unused sequential element gen_deflt_chks.gen_ltwt_slave_side.ASR_81_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:2406]
+WARNING: [Synth 8-6014] Unused sequential element gen_deflt_chks.gen_ltwt_slave_side.ASR_82_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:2415]
+WARNING: [Synth 8-6014] Unused sequential element gen_deflt_chks.gen_ltwt_slave_side.ASR_83_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:2424]
+WARNING: [Synth 8-6014] Unused sequential element gen_deflt_chks.gen_ltwt_slave_side.ASR_84_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:2433]
+WARNING: [Synth 8-6014] Unused sequential element gen_deflt_chks.gen_ltwt_slave_side.ASR_85_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:2442]
+WARNING: [Synth 8-6014] Unused sequential element gen_deflt_chks.gen_ltwt_slave_side.ASR_86_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:2451]
+WARNING: [Synth 8-6014] Unused sequential element gen_deflt_chks.gen_ltwt_slave_side.ASR_87_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:2460]
+WARNING: [Synth 8-6014] Unused sequential element ASR_37_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:388]
+WARNING: [Synth 8-6014] Unused sequential element ASR_68_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:388]
+WARNING: [Synth 8-6014] Unused sequential element ASRX_2_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:388]
+WARNING: [Synth 8-6014] Unused sequential element ASRX_3_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:388]
+WARNING: [Synth 8-6014] Unused sequential element gen_excl.ExclIdDelta_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:3444]
+WARNING: [Synth 8-6014] Unused sequential element gen_excl.ExclQos_reg[1] was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:3576]
+WARNING: [Synth 8-6014] Unused sequential element gen_excl.ExclQos_reg[0] was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:3576]
+WARNING: [Synth 8-6014] Unused sequential element gen_excl.ExclUser_reg[1] was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:3578]
+WARNING: [Synth 8-6014] Unused sequential element gen_excl.ExclUser_reg[0] was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:3578]
+WARNING: [Synth 8-6014] Unused sequential element gen_wstrb.StrbAddr_q1_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:3879]
+WARNING: [Synth 8-6014] Unused sequential element gen_wstrb.StrbAddr_q2_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:3880]
+WARNING: [Synth 8-6014] Unused sequential element gen_wstrb.StrbSize_q1_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:3881]
+WARNING: [Synth 8-6014] Unused sequential element gen_wstrb.StrbSize_q2_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:3882]
+WARNING: [Synth 8-6014] Unused sequential element reset_resync_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:2989]
+WARNING: [Synth 8-6014] Unused sequential element gen_reset_pulse.count_clk_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:3017]
+WARNING: [Synth 8-6014] Unused sequential element gen_reset_pulse.en_chk_r_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:3037]
+WARNING: [Synth 8-6014] Unused sequential element gen_reset_pulse.reset_pulse_violation_i_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:3047]
+WARNING: [Synth 8-6014] Unused sequential element gen_metadata.ASR_102_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:3072]
+WARNING: [Synth 8-6014] Unused sequential element gen_metadata.ASR_103_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:3073]
+WARNING: [Synth 8-6014] Unused sequential element reset_resync_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6249]
+WARNING: [Synth 8-6014] Unused sequential element pc_snapshot_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6473]
+WARNING: [Synth 8-6014] Unused sequential element awlock_q_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6376]
+WARNING: [Synth 8-6014] Unused sequential element awqos_q_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6379]
+WARNING: [Synth 8-6014] Unused sequential element awregion_q_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6380]
+WARNING: [Synth 8-6014] Unused sequential element awuser_q_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6381]
+WARNING: [Synth 8-6014] Unused sequential element wuser_q_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6387]
+WARNING: [Synth 8-6014] Unused sequential element bid_q_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6390]
+WARNING: [Synth 8-6014] Unused sequential element buser_q_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6392]
+WARNING: [Synth 8-6014] Unused sequential element arid_q_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6395]
+WARNING: [Synth 8-6014] Unused sequential element arlen_q_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6397]
+WARNING: [Synth 8-6014] Unused sequential element arsize_q_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6398]
+WARNING: [Synth 8-6014] Unused sequential element arburst_q_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6399]
+WARNING: [Synth 8-6014] Unused sequential element arlock_q_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6400]
+WARNING: [Synth 8-6014] Unused sequential element arcache_q_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6401]
+WARNING: [Synth 8-6014] Unused sequential element arqos_q_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6403]
+WARNING: [Synth 8-6014] Unused sequential element arregion_q_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6404]
+WARNING: [Synth 8-6014] Unused sequential element aruser_q_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6405]
+WARNING: [Synth 8-6014] Unused sequential element rid_q_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6408]
+WARNING: [Synth 8-6014] Unused sequential element rlast_q_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6409]
+WARNING: [Synth 8-6014] Unused sequential element ruser_q_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6412]
+WARNING: [Synth 8-6014] Unused sequential element awlock_qq_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6422]
+WARNING: [Synth 8-6014] Unused sequential element awqos_qq_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6425]
+WARNING: [Synth 8-6014] Unused sequential element awregion_qq_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6426]
+WARNING: [Synth 8-6014] Unused sequential element awuser_qq_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6427]
+WARNING: [Synth 8-6014] Unused sequential element wuser_qq_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6433]
+WARNING: [Synth 8-6014] Unused sequential element bid_qq_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6436]
+WARNING: [Synth 8-6014] Unused sequential element buser_qq_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6438]
+WARNING: [Synth 8-6014] Unused sequential element arid_qq_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6441]
+WARNING: [Synth 8-6014] Unused sequential element arlen_qq_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6443]
+WARNING: [Synth 8-6014] Unused sequential element arsize_qq_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6444]
+WARNING: [Synth 8-6014] Unused sequential element arburst_qq_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6445]
+WARNING: [Synth 8-6014] Unused sequential element arlock_qq_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6446]
+WARNING: [Synth 8-6014] Unused sequential element arcache_qq_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6447]
+WARNING: [Synth 8-6014] Unused sequential element arqos_qq_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6449]
+WARNING: [Synth 8-6014] Unused sequential element arregion_qq_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6450]
+WARNING: [Synth 8-6014] Unused sequential element aruser_qq_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6451]
+WARNING: [Synth 8-6014] Unused sequential element rid_qq_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6454]
+WARNING: [Synth 8-6014] Unused sequential element rlast_qq_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6455]
+WARNING: [Synth 8-6014] Unused sequential element ruser_qq_reg was removed.  [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6458]
+WARNING: [Synth 8-3848] Net s_axi_rdata_i in module/entity axi_protocol_checker_v2_0_17_top does not have driver. [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6708]
+WARNING: [Synth 8-7129] Port aclk in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[107] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[106] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[105] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[104] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[103] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[102] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[101] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[100] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[99] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[98] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[97] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[96] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[95] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[94] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[93] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[92] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[91] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[90] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[89] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[88] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[87] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[86] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[85] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[84] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[83] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[82] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[81] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[80] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[79] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[78] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[77] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[76] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[75] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[74] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[73] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[72] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[71] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[70] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[69] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[68] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[67] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[66] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[65] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[64] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[63] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[62] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[61] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[60] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[59] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[58] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[57] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[56] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[55] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[54] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[53] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[52] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[51] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[50] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[49] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[48] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[47] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[46] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[45] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[44] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[43] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[42] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[41] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[40] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[39] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[38] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[37] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[36] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[35] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[34] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[33] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[32] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[31] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[30] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[29] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[28] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[27] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[26] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[25] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[24] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[23] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[22] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[21] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[20] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[19] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[18] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[17] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[16] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[15] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[14] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[13] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[12] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[11] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[10] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+WARNING: [Synth 8-7129] Port pc_status[9] in module axi_protocol_checker_v2_0_17_reporter is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 1554.652 ; gain = 592.766
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:07 . Memory (MB): peak = 1554.652 ; gain = 592.766
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:07 . Memory (MB): peak = 1554.652 ; gain = 592.766
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.024 . Memory (MB): peak = 1554.652 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ip/design_top_axi_protocol_checker_0_0/design_top_axi_protocol_checker_0_0_ooc.xdc] for cell 'inst'
+Finished Parsing XDC File [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ip/design_top_axi_protocol_checker_0_0/design_top_axi_protocol_checker_0_0_ooc.xdc] for cell 'inst'
+Parsing XDC File [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ip/design_top_axi_protocol_checker_0_0/design_top_axi_protocol_checker_0_0.xdc] for cell 'inst'
+Finished Parsing XDC File [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ip/design_top_axi_protocol_checker_0_0/design_top_axi_protocol_checker_0_0.xdc] for cell 'inst'
+Parsing XDC File [C:/basics/project_uart/project_uart.runs/design_top_axi_protocol_checker_0_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/basics/project_uart/project_uart.runs/design_top_axi_protocol_checker_0_0_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1652.164 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.029 . Memory (MB): peak = 1652.172 ; gain = 0.008
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:04 ; elapsed = 00:00:11 . Memory (MB): peak = 1652.172 ; gain = 690.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35ticsg324-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:04 ; elapsed = 00:00:11 . Memory (MB): peak = 1652.172 ; gain = 690.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property mark_debug = true for inst/pc_status[159]. (constraint file  c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ip/design_top_axi_protocol_checker_0_0/design_top_axi_protocol_checker_0_0.xdc, line 2).
+Applied set_property KEEP_HIERARCHY = SOFT for inst. (constraint file  C:/basics/project_uart/project_uart.runs/design_top_axi_protocol_checker_0_0_synth_1/dont_touch.xdc, line 9).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:04 ; elapsed = 00:00:11 . Memory (MB): peak = 1652.172 ; gain = 690.285
+---------------------------------------------------------------------------------
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-802] inferred FSM for state register 'gen_cam.state_reg' in module 'axi_protocol_checker_v2_0_17_threadcam'
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'CORE'. This will prevent further optimization [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6576]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'REP'. This will prevent further optimization [c:/basics/project_uart/project_uart.gen/sources_1/bd/design_top/ipshared/cdd1/hdl/axi_protocol_checker_v2_0_vl_rfs.sv:6654]
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                               00 | 00000000000000000000000000000000
+                OVERFLOW |                               01 | 00000000000000000000000000000010
+                 PENDING |                               10 | 00000000000000000000000000000011
+                ALLOCATE |                               11 | 00000000000000000000000000000001
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'gen_cam.state_reg' using encoding 'sequential' in module 'axi_protocol_checker_v2_0_17_threadcam'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:11 . Memory (MB): peak = 1652.172 ; gain = 690.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   24 Bit       Adders := 2     
+	   2 Input   15 Bit       Adders := 1     
+	   2 Input    9 Bit       Adders := 5     
+	   2 Input    7 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 13    
+	   2 Input    3 Bit       Adders := 8     
+	   2 Input    2 Bit       Adders := 4     
++---Registers : 
+	              160 Bit    Registers := 1     
+	               32 Bit    Registers := 6     
+	               24 Bit    Registers := 7     
+	               12 Bit    Registers := 4     
+	               11 Bit    Registers := 1     
+	                9 Bit    Registers := 3     
+	                8 Bit    Registers := 35    
+	                7 Bit    Registers := 4     
+	                5 Bit    Registers := 10    
+	                4 Bit    Registers := 31    
+	                3 Bit    Registers := 52    
+	                2 Bit    Registers := 19    
+	                1 Bit    Registers := 164   
++---Muxes : 
+	   2 Input   16 Bit        Muxes := 2     
+	   2 Input    9 Bit        Muxes := 2     
+	   2 Input    7 Bit        Muxes := 2     
+	   8 Input    7 Bit        Muxes := 2     
+	   4 Input    4 Bit        Muxes := 4     
+	   2 Input    4 Bit        Muxes := 7     
+	   5 Input    3 Bit        Muxes := 2     
+	   2 Input    3 Bit        Muxes := 4     
+	   2 Input    2 Bit        Muxes := 26    
+	   4 Input    2 Bit        Muxes := 2     
+	   6 Input    1 Bit        Muxes := 10    
+	  12 Input    1 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 47    
+	   4 Input    1 Bit        Muxes := 16    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:04 ; elapsed = 00:00:14 . Memory (MB): peak = 1652.172 ; gain = 690.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++------------+---------------------+----------------+----------------------+-------------+
+|Module Name | RTL Object          | Inference      | Size (Depth x Width) | Primitives  | 
++------------+---------------------+----------------+----------------------+-------------+
+|inst/CORE   | AWCMD/data_ram_reg  | User Attribute | 8 x 19               | RAM32M x 4  | 
+|inst/CORE   | WCHECK/data_ram_reg | User Attribute | 8 x 13               | RAM32M x 3  | 
++------------+---------------------+----------------+----------------------+-------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:05 ; elapsed = 00:00:17 . Memory (MB): peak = 1652.172 ; gain = 690.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:05 ; elapsed = 00:00:18 . Memory (MB): peak = 1652.172 ; gain = 690.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++------------+---------------------+----------------+----------------------+-------------+
+|Module Name | RTL Object          | Inference      | Size (Depth x Width) | Primitives  | 
++------------+---------------------+----------------+----------------------+-------------+
+|inst/CORE   | AWCMD/data_ram_reg  | User Attribute | 8 x 19               | RAM32M x 4  | 
+|inst/CORE   | WCHECK/data_ram_reg | User Attribute | 8 x 13               | RAM32M x 3  | 
++------------+---------------------+----------------+----------------------+-------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:05 ; elapsed = 00:00:18 . Memory (MB): peak = 1652.172 ; gain = 690.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:06 ; elapsed = 00:00:20 . Memory (MB): peak = 1652.172 ; gain = 690.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:06 ; elapsed = 00:00:20 . Memory (MB): peak = 1652.172 ; gain = 690.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:06 ; elapsed = 00:00:20 . Memory (MB): peak = 1652.172 ; gain = 690.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:06 ; elapsed = 00:00:20 . Memory (MB): peak = 1652.172 ; gain = 690.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:20 . Memory (MB): peak = 1652.172 ; gain = 690.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:06 ; elapsed = 00:00:20 . Memory (MB): peak = 1652.172 ; gain = 690.285
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++----------------------------------+--------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name                       | RTL Name                                                                       | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++----------------------------------+--------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|axi_protocol_checker_v2_0_17_core | i_Axi4PC_asr_inline/gen_deflt_chks.gen_ltwt_slave_side.WSTRB_stage_2_eq_reg[0] | 3      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|axi_protocol_checker_v2_0_17_core | gen_wstrb.Strb_q3_reg[3]                                                       | 3      | 4     | NO           | NO                 | YES               | 4      | 0       | 
+|axi_protocol_checker_v2_0_17_core | gen_wstrb.CHKSTRB_stage_2_eq_reg[0]                                            | 3      | 1     | NO           | NO                 | NO                | 1      | 0       | 
++----------------------------------+--------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+
+Dynamic Shift Register Report:
++------------+---------------+--------+------------+--------+---------+--------+--------+--------+
+|Module Name | RTL Name      | Length | Data Width | SRL16E | SRLC32E | Mux F7 | Mux F8 | Mux F9 | 
++------------+---------------+--------+------------+--------+---------+--------+--------+--------+
+|dsrl        | shift_reg_reg | 4      | 1          | 1      | 0       | 0      | 0      | 0      | 
++------------+---------------+--------+------------+--------+---------+--------+--------+--------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |LUT1   |   148|
+|2     |LUT2   |    63|
+|3     |LUT3   |    59|
+|4     |LUT4   |    41|
+|5     |LUT5   |    43|
+|6     |LUT6   |   185|
+|7     |RAM32M |     3|
+|8     |SRL16E |    10|
+|9     |FDRE   |   632|
+|10    |FDSE   |     9|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:06 ; elapsed = 00:00:20 . Memory (MB): peak = 1652.172 ; gain = 690.285
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 142 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:03 ; elapsed = 00:00:19 . Memory (MB): peak = 1652.172 ; gain = 592.766
+Synthesis Optimization Complete : Time (s): cpu = 00:00:06 ; elapsed = 00:00:20 . Memory (MB): peak = 1652.172 ; gain = 690.285
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1652.172 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 3 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1652.172 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 3 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 3 instances
+
+Synth Design complete | Checksum: bd060d93
+INFO: [Common 17-83] Releasing license: Synthesis
+46 Infos, 186 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:07 ; elapsed = 00:00:24 . Memory (MB): peak = 1652.172 ; gain = 1090.766
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1652.172 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/basics/project_uart/project_uart.runs/design_top_axi_protocol_checker_0_0_synth_1/design_top_axi_protocol_checker_0_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP design_top_axi_protocol_checker_0_0, cache-ID = 4725bbe2b353d603
+INFO: [Coretcl 2-1174] Renamed 20 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1652.172 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/basics/project_uart/project_uart.runs/design_top_axi_protocol_checker_0_0_synth_1/design_top_axi_protocol_checker_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_top_axi_protocol_checker_0_0_utilization_synth.rpt -pb design_top_axi_protocol_checker_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Oct 31 09:49:19 2024...

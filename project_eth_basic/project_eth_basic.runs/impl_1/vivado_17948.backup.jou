@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Thu Oct 24 22:16:00 2024
+# Process ID: 17948
+# Current directory: C:/project_eth_basic/project_eth_basic.runs/impl_1
+# Command line: vivado.exe -log top_tx.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source top_tx.tcl -notrace
+# Log file: C:/project_eth_basic/project_eth_basic.runs/impl_1/top_tx.vdi
+# Journal file: C:/project_eth_basic/project_eth_basic.runs/impl_1\vivado.jou
+# Running On        :kiclabserver
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :22631
+# Processor Detail  :Intel(R) Core(TM) i9-14900KF
+# CPU Frequency     :3187 MHz
+# CPU Physical cores:24
+# CPU Logical cores :32
+# Host memory       :68423 MB
+# Swap memory       :4294 MB
+# Total Virtual     :72718 MB
+# Available Virtual :58273 MB
+#-----------------------------------------------------------
+source top_tx.tcl -notrace
